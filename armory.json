@@ -13,6 +13,30 @@
       "command_name": "ligolo-start",
       "repo_url": "https://github.com/dimasma0305/oscp-ligolo-extension",
       "public_key": "RWT2KOLEdDvTpXUQ4R3mAFL3G0tReNsKaSe+9hHenutxqtl+0aGZNbrc"
+    },
+    {
+      "name": "OSCP Windows tools A",
+      "command_name": "oscp-godpotato",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
+    },
+    {
+      "name": "OSCP Windows tools B",
+      "command_name": "oscp-snaffler",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
+    },
+    {
+      "name": "OSCP Linux tools",
+      "command_name": "oscp-linpeas",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
+    },
+    {
+      "name": "OSCP Sift",
+      "command_name": "oscp-sift",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
     }
   ],
   "bundles": []
