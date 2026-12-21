@@ -1,12 +1,5 @@
 {
-  "aliases": [
-    {
-      "name": "winPEAS",
-      "command_name": "winpeas",
-      "repo_url": "https://github.com/dimasma0305/oscp-winpeas-alias",
-      "public_key": "RWRVHxvVun0Bqqt9r4BGek030COpJdc8JVk79e+TLkIDEaGxYniZaMWH"
-    }
-  ],
+  "aliases": [],
   "extensions": [
     {
       "name": "Ligolo-ng",
