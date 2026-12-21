@@ -1,0 +1,12 @@
+{
+  "aliases": [],
+  "extensions": [
+    {
+      "name": "Ligolo-ng",
+      "command_name": "ligolo-start",
+      "repo_url": "https://github.com/dimasma0305/oscp-ligolo-extension",
+      "public_key": "RWT2KOLEdDvTpXUQ4R3mAFL3G0tReNsKaSe+9hHenutxqtl+0aGZNbrc"
+    }
+  ],
+  "bundles": []
+}
