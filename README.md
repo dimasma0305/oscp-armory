@@ -9,6 +9,6 @@ armory add oscp-armory --url https://api.github.com/repos/dimasma0305/oscp-armor
 armory install ligolo-start --armory oscp-armory
 ```
 
-## Publish a new index
+## Release workflow
 
-Sign `armory.json` with the catalog Minisign key. Upload `armory.json` and `armory.minisig` as assets on a new GitHub release. The private key stays outside this repository. Each extension entry points to its own release repository and public key.
+Pull requests and pushes to `main` validate `armory.json`. Push a semantic version tag, such as `v1.0.1`, to sign the index and publish `armory.json` and `armory.minisig` on a GitHub release. Configure the repository secret `MINISIGN_PRIVATE_KEY` with the catalog Minisign key before tagging. The private key stays outside this repository. Each extension entry points to its own release repository and public key.
