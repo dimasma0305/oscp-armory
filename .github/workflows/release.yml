@@ -24,10 +24,10 @@ jobs:
           index = json.loads(Path("armory.json").read_text())
           assert set(index) == {"aliases", "extensions", "bundles"}
           names = set()
-          for extension in index["extensions"]:
-              assert extension["repo_url"].startswith("https://github.com/")
-              assert extension["public_key"].startswith("RW")
-              name = extension["command_name"]
+          for package in index["aliases"] + index["extensions"]:
+              assert package["repo_url"].startswith("https://github.com/")
+              assert package["public_key"].startswith("RW")
+              name = package["command_name"]
               assert name and name not in names
               names.add(name)
           PY

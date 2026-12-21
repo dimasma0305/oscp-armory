@@ -7,7 +7,12 @@ This repository is the signed catalog for my Sliver extensions. Its `armory.json
 ```text
 armory add oscp-armory --url https://api.github.com/repos/dimasma0305/oscp-armory/releases --pubkey RWScyfG+p3nRK8aErzfiRibvvPZxxWkW694BVKpXQQJ5CelCfJKEZPXg
 armory install ligolo-start --armory oscp-armory
+armory install winpeas --armory oscp-armory
 ```
+
+## Recon and privilege checks
+
+The official Sliver Armory already publishes the Windows `seatbelt` and `sharpup` aliases, so this catalog does not duplicate them. Install them from Sliver's Default Armory with `armory install seatbelt` and `armory install sharpup`. This catalog adds the missing `winpeas` alias from a separate signed package. linPEAS is a shell script; use Sliver's `upload` and `execute` commands with the local toolkit copy.
 
 ## Release workflow
 
