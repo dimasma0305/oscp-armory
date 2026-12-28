@@ -2,6 +2,18 @@
   "aliases": [],
   "extensions": [
     {
+      "name": "OSCP tool output and selection",
+      "command_name": "oscp-tool",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
+    },
+    {
+      "name": "OSCP toolkit upload",
+      "command_name": "oscp-upload",
+      "repo_url": "https://github.com/dimasma0305/oscp-toolbox-extension",
+      "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
+    },
+    {
       "name": "Ligolo-ng",
       "command_name": "ligolo-start",
       "repo_url": "https://github.com/dimasma0305/oscp-ligolo-extension",
