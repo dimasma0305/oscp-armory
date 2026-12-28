@@ -44,5 +44,36 @@
       "public_key": "RWQfu8CiCwsNrZTxi5xQv4CR6GUXF5QX6Fermn4wYQvqhbQ905nYBFe0"
     }
   ],
-  "bundles": []
+  "bundles": [
+    {
+      "name": "oscp-all",
+      "packages": [
+        "oscp-godpotato",
+        "oscp-snaffler",
+        "oscp-linpeas",
+        "oscp-sift",
+        "oscp-upload",
+        "ligolo-start",
+        "oscp-tool"
+      ]
+    },
+    {
+      "name": "oscp-windows",
+      "packages": [
+        "oscp-godpotato",
+        "oscp-snaffler",
+        "oscp-sift",
+        "oscp-upload",
+        "oscp-tool"
+      ]
+    },
+    {
+      "name": "oscp-linux",
+      "packages": [
+        "oscp-linpeas",
+        "oscp-upload",
+        "oscp-tool"
+      ]
+    }
+  ]
 }

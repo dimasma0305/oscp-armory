@@ -30,6 +30,15 @@ jobs:
               name = package["command_name"]
               assert name and name not in names
               names.add(name)
+          bundle_names = set()
+          for bundle in index["bundles"]:
+              assert set(bundle) == {"name", "packages"}
+              name = bundle["name"]
+              assert name and name not in names and name not in bundle_names
+              bundle_names.add(name)
+              packages = bundle["packages"]
+              assert packages and len(packages) == len(set(packages))
+              assert all(package in names for package in packages)
           PY
 
   release:
